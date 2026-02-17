@@ -22,6 +22,7 @@ import (
 	cmdcomment "github.com/elastic/ecctl/cmd/comment"
 	cmddeployment "github.com/elastic/ecctl/cmd/deployment"
 	cmdplatform "github.com/elastic/ecctl/cmd/platform"
+	cmdproject "github.com/elastic/ecctl/cmd/project"
 	cmdstack "github.com/elastic/ecctl/cmd/stack"
 	cmduser "github.com/elastic/ecctl/cmd/user"
 )
@@ -32,6 +33,7 @@ func init() {
 		cmdcomment.Command,
 		cmddeployment.Command,
 		cmdplatform.Command,
+		cmdproject.Command,
 		cmduser.Command,
 		cmdstack.Command,
 	)
